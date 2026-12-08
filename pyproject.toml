@@ -1,0 +1,13 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+[project]
+name="llm-data-automation"
+version="0.1.0"
+description="LLM-assisted data validation and pipeline operations with deterministic gates and human approval"
+requires-python=">=3.10"
+dependencies=[]
+[project.scripts]
+llm-data-run="llm_data_automation.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]

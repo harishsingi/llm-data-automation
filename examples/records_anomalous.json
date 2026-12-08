@@ -1,0 +1,18 @@
+[
+  {
+    "order_id": "o4",
+    "amount": 125000.0,
+    "event_date": "2026-12-01",
+    "email": "person@example.com"
+  },
+  {
+    "order_id": null,
+    "amount": -5.0,
+    "event_date": "2026-12-01"
+  },
+  {
+    "order_id": "o2",
+    "amount": 18.0,
+    "event_date": "2026-12-01"
+  }
+]

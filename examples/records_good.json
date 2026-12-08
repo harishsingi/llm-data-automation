@@ -1,0 +1,17 @@
+[
+  {
+    "order_id": "o1",
+    "amount": 42.5,
+    "event_date": "2026-12-01"
+  },
+  {
+    "order_id": "o2",
+    "amount": 18.0,
+    "event_date": "2026-12-01"
+  },
+  {
+    "order_id": "o3",
+    "amount": 99.99,
+    "event_date": "2026-12-01"
+  }
+]

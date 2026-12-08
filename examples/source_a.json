@@ -1,0 +1,14 @@
+[
+  {
+    "order_id": "o1",
+    "amount": 42.5
+  },
+  {
+    "order_id": "o2",
+    "amount": 18.0
+  },
+  {
+    "order_id": "o3",
+    "amount": 99.99
+  }
+]

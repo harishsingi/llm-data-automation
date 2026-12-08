@@ -1,0 +1,17 @@
+{
+  "dataset": "daily_orders",
+  "key_column": "order_id",
+  "amount_column": "amount",
+  "max_prompt_chars": 4000,
+  "require_human_approval": true,
+  "rules": {
+    "not_null": [
+      "order_id",
+      "amount",
+      "event_date"
+    ],
+    "amount_min": 0,
+    "amount_max": 10000
+  },
+  "reconcile_tolerance": 0.01
+}
